@@ -8,4 +8,4 @@ Es handelt sich bei dem Projekt um eine App für Touristen, welche eine Städter
 Hosting)
 
 # Our Kanban (Project board)
-We started with a 'basic Kanban' template.
+We started with a 'basic Kanban' template. Then we added the tasks that we have to do.
