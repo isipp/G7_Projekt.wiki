@@ -1,8 +1,8 @@
-**How did you experience the tripple workload:**
+**How did you experience the tripple workload:
 
-*** project management agreements,**
-*** handling documentation via GitHub,**
-*** implementing the actual changes for the website**
+* project management agreements,
+* handling documentation via GitHub,
+* implementing the actual changes for the website**
 
 The roles where pretty much clear and we all quickly agreed on what everybody should do. I think we would have benefited more from the project management, e.g. Kanban, if we would have begun earlier. We could have structured it better and therefore it would have been even more useful.
 
