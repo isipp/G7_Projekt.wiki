@@ -10,7 +10,10 @@ Handling the documentation on GitHub was very hard for us at the beginning, beca
 
 **When was managing issues and changes a support and when was it a barrier?**
 
-... your answer
+It was a support because we could cleary and well structured see what suggestions where made. We also communicate issues on whatsapp, but there it quickly looks very chaotic.
+We still used whatsapp to agree on issues. Once we agreed we put it on the managing table.
+Managing the changes was a littble bit a barrier when two people made changes. For example, on person changed the background without commiting to the master branch. The other person worked on the same code at the same time and changed the content of the site in their branch. So, in the end it was chaotic for us to manage the changes.
+
 
 **Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?**
 
