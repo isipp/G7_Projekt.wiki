@@ -8,7 +8,7 @@ The roles where pretty much clear and we all quickly agreed on what everybody sh
 
 Handling the documentation on GitHub was very hard for us at the beginning, because we all where new to Git and haven’t used it before. Once we we learned how to handle GitHub is was very easy to use. Implementing the changes to the website was easy because we alredy had a html structure and only had to change the content on the site. To do that we used the issues feature of Github.
 
-When was managing issues and changes a support and when was it a barrier?
+**When was managing issues and changes a support and when was it a barrier?**
 
 ... your answer
 
