@@ -3,7 +3,7 @@ Es handelt sich bei dem Projekt um eine App für Touristen, welche eine Städter
 
 # Roles within the team
 [LackyLay](https://github.com/LackyLay) (Nikita Glebov) - coordinating layout and design (HTML/CSS)  
-[denic015](https://github.com/denic015) (Deni Cicic) - coordinating wiki (Contribution Guidelines)  
+[denic015](https://github.com/denic015) (Deni Cicic) & [nik04r](https://github.com/nik04r) (Nikola Radovanovic) - coordinating wiki (Contribution Guidelines)  
 [isipp](https://github.com/isipp) (Isabel Pribyl) - coordinating wiki (Kanban, Branches and GitHub
 Hosting)
 
