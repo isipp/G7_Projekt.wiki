@@ -1,10 +1,12 @@
-How did you experience the tripple workload:
+**How did you experience the tripple workload:**
 
-* project management agreements,
-* handling documentation via GitHub,
-* implementing the actual changes for the website
+*** project management agreements,**
+*** handling documentation via GitHub,**
+*** implementing the actual changes for the website**
 
-... your answer
+The roles where pretty much clear and we all quickly agreed on what everybody should do. I think we would have benefited more from the project management, e.g. Kanban, if we would have begun earlier. We could have structured it better and therefore it would have been even more useful.
+
+Handling the documentation on GitHub was very hard for us at the beginning, because we all where new to Git and haven’t used it before. Once we we learned how to handle GitHub is was very easy to use. Implementing the changes to the website was easy because we alredy had a html structure and only had to change the content on the site. To do that we used the issues feature of Github.
 
 When was managing issues and changes a support and when was it a barrier?
 
